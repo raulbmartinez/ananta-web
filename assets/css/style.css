@@ -1394,7 +1394,7 @@ section.home-cases{background:var(--grey-light);padding:110px 0;border-top:1px s
 .post-body h2, .post-body h3{line-height:1.25;}
 .post-body .post-caption{font-size:13px;color:var(--grey);font-style:italic;text-align:center;margin:-28px 0 32px;}
 
-/* Travaini (solo EN): series con foto sobre blanco y datos máximos */
+/* Interpump y Travaini: equipos con foto sobre blanco y datos principales */
 .trav-grid{gap:16px;background:none;border:0;}
 .trav-grid--5{grid-template-columns:repeat(5,minmax(0,1fr));}
 .trav-grid--4{grid-template-columns:repeat(4,minmax(0,1fr));}
