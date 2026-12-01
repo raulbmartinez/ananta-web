@@ -1412,3 +1412,10 @@ section.home-cases{background:var(--grey-light);padding:110px 0;border-top:1px s
 @media (max-width:1100px){.trav-grid--5{grid-template-columns:repeat(3,minmax(0,1fr));}.trav-grid--4{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media (max-width:760px){.trav-grid--5,.trav-grid--4,.trav-grid--3{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}.trav-grid > *{padding:14px;}.card-grid.trav-grid .card-media{margin:-14px -14px 12px;}}
 @media (max-width:420px){.trav-grid--5,.trav-grid--4,.trav-grid--3{grid-template-columns:1fr;}}
+
+/* Dos fotos juntas en una tarjeta ancha (Reparación de equipos dinámicos) */
+.card-grid > .card-wide .card-media.media-pair{display:grid;grid-template-columns:2fr 3fr;gap:3px;background:var(--white);}
+.card-grid > .card-wide .card-media.media-pair img{position:static;min-width:0;min-height:0;height:100%;}
+.card-grid > .card-wide .card-media.media-pair{grid-template-rows:minmax(0,1fr);}
+.card-grid > .card-wide .card-media.media-pair::after{display:none;}
+@media (min-width:861px){.card-grid > .card-wide .card-media.media-pair{height:0;min-height:100%;aspect-ratio:auto;}}
